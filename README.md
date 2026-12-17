@@ -9,6 +9,7 @@
 |---|---|
 | `E- book Test Plan.docx` | High-level test plan |
 | `Test Cases Export.csv` | All 30 test cases with ID, scenario, functional and non-functional requirement, steps, expected result, priority, test type and execution status |
+| `Test Execution Report.doc` |	Test execution (summary) report in IEEE 829 format: results, defects, evaluation and detailed results for both test runs
 | `E-book Sprint 1.pdf` | Test run report generated in Testworthy – E-Book Sprint 1 |
 | `E-book Sprint 2.pdf` | Test run report generated in Testworthy – E-Book Sprint 2 |
 | `E-book Milestone.pdf` | Milestone report generated in Testworthy – both runs, 70% pass rate |
