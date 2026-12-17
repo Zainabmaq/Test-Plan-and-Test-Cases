@@ -7,7 +7,7 @@
 
 | File | What it is |
 |---|---|
-| `Online Book Store Test Plan.docx` | High-level test plan |
+| `E- book Test Plan.docx` | High-level test plan |
 | `Test Cases Export.csv` | All 30 test cases with ID, scenario, functional and non-functional requirement, steps, expected result, priority, test type and execution status |
 | `E-book Sprint 1.pdf` | Test run report generated in Testworthy – E-Book Sprint 1 |
 | `E-book Sprint 2.pdf` | Test run report generated in Testworthy – E-Book Sprint 2 |
